@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>房源系列 — Acreon 私人地产</title>
+  <meta name="description" content="浏览 Acreon 的建筑别墅、顶层公寓、庄园与新开发项目系列。">
+  <link rel="preload" href="assets/fonts/bodoni-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/pages.css?v=3">
+</head>
+<body class="is-loading" data-page="listings">
+<noscript><style>.loader{display:none!important}body{overflow:auto!important}[data-reveal],.line-mask>span{opacity:1!important;transform:none!important}.img-reveal::after{display:none!important}.blueprint svg *{stroke-dashoffset:0!important}</style></noscript>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <div class="loader__brand"><span>Acreon</span></div>
+    <div class="loader__bar"><i></i></div>
+    <div class="loader__count">000</div>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="page-hero__grid">
+        <div>
+          <nav class="breadcrumb" aria-label="面包屑">
+            <a href="index.html">首页</a><i></i><span>房源</span>
+          </nav>
+          <h1 data-reveal>宅邸<em>系列</em><br>与城市居所</h1>
+        </div>
+        <div class="page-hero__aside" data-reveal data-delay="120">
+          <p>二十四套私人宅邸，从崖边别墅到整层顶层公寓。每一套都由我们的工作室亲自到访、测绘与拍摄。</p>
+          <div style="display:flex;gap:36px;margin-top:22px">
+            <div>
+              <div class="stat__num" style="font-size:34px"><span data-count="24">0</span></div>
+              <span class="stat__label">在售</span>
+            </div>
+            <div>
+              <div class="stat__num" style="font-size:34px"><span data-count="11">0</span></div>
+              <span class="stat__label">出租</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-hero__strip">
+        <div class="img-reveal"><img src="assets/images/property-1.jpg" alt="带泳池的别墅" loading="lazy"></div>
+        <div class="img-reveal"><img src="assets/images/item-pool.jpg" alt="泳池细节" loading="lazy"></div>
+        <div class="img-reveal"><img src="assets/images/interior-bedroom.jpg" alt="卧室室内" loading="lazy"></div>
+        <div class="img-reveal"><img src="assets/images/property-4.jpg" alt="顶层公寓" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="filterbar">
+    <div class="wrap filterbar__inner">
+      <div class="chips" role="group" aria-label="筛选房源">
+        <button class="chip is-active" data-filter="all">全部房源 <small>24</small></button>
+        <button class="chip" data-filter="type:Villa">别墅</button>
+        <button class="chip" data-filter="type:Penthouse">顶层公寓</button>
+        <button class="chip" data-filter="type:Estate">庄园</button>
+        <button class="chip" data-filter="type:New Development">新开发项目</button>
+        <button class="chip" data-filter="status:For Rent">出租</button>
+      </div>
+      <div class="filters-right">
+        <span class="count-note">显示 <b data-count-num>0</b> / <b data-total>0</b></span>
+        <div class="sort-select" data-sort>
+          <button type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span data-sort-label>精选排序</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul role="listbox">
+            <li><button type="button" class="is-on" data-sort-value="featured">精选排序</button></li>
+            <li><button type="button" data-sort-value="price-desc">价格 · 由高到低</button></li>
+            <li><button type="button" data-sort-value="price-asc">价格 · 由低到高</button></li>
+            <li><button type="button" data-sort-value="beds-desc">卧室 · 由多到少</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="results-grid" data-results></div>
+    <div class="empty-state" data-empty>
+      <h3>暂时没有匹配的房源。</h3>
+      <p>试着放宽筛选条件，或联系顾问了解非公开宅邸。</p>
+      <a class="btn" href="contact.html" style="margin-top:22px">私人顾问</a>
+    </div>
+    <div class="load-more-row">
+      <button class="btn" data-load-more>
+        查看更多房源
+        <span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+      </button>
+    </div>
+  </div>
+</main>
+
+<script src="assets/js/chrome.js?v=3"></script>
+<script src="assets/js/app.js?v=3"></script>
+<script src="assets/js/listings.js?v=3"></script>
+</body>
+</html>
